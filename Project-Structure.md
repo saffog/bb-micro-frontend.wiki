@@ -1,13 +1,23 @@
 # Project Structure
 ## Approach
+## Atomic Design
+Atomic design is a methodology for creating design systems developed by Brad Frost. It provides a way to break down interfaces into basic building blocks called “atoms.”
 
+These simple UI atoms can then be combined into more complex reusable components.
+
+## Graphic Representation
+![image](https://github.com/saffog/bb-micro-frontend/assets/44537183/51be1a29-1501-4f06-affa-2011c752e862)
+Extracted from: https://www.justinmind.com/blog/atomic-design/?fb_ref=270cc0355dae4ba1a86ba3136c80772e-Twitter
+
+## Following the approach for our purposes.
 To follow the modern web development standard, we will take the "Atomic Model" as main architectural style to build our projects.
+
 Each component has own folder with it name, and inside of it each one will contain two files.
 
 - index.tsx: It refers to the main code that build all the component logic
 - index.css: It refers to the styles of the component.
 
-
+## Description
 ### Atoms
 it refers to little building blocks of matter, like buttons, icons, text area, spinner, so on.
 - **atoms**
@@ -161,4 +171,7 @@ The components described above are the main ones to follow in atomic design in o
 - package.json
 
 
-Reference: [Atomic Design React](https://medium.com/@janelle.wg/atomic-design-pattern-how-to-structure-your-react-application-2bb4d9ca5f97) 
+References: 
+- [Atomic Design React](https://medium.com/@janelle.wg/atomic-design-pattern-how-to-structure-your-react-application-2bb4d9ca5f97) 
+- [A Guide of Atomic Design with React Components] (https://dev.to/scofieldidehen/a-guide-to-atomic-design-with-react-components-34k1)
+- [The guide of Atomic Design in UX] (https://www.justinmind.com/blog/atomic-design/?fb_ref=270cc0355dae4ba1a86ba3136c80772e-Twitter)
