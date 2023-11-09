@@ -1,4 +1,5 @@
-# Objetive
+# Micro Frontend Building Code Block
+## Objetive
 
 The idea is to create [micro frontend concept](https://micro-frontends.org/) code building block that fulfills the next criteria:
 
@@ -6,7 +7,7 @@ The idea is to create [micro frontend concept](https://micro-frontends.org/) cod
 - Saleable, the cbb in an hypothetical scenario should be seleable
 - Demonstrable, the cbb should be demonstrable 
 
-# Context
+## Context
 
 In order to accomplish a micro frontend example we decided to build a web application for a hypothetical financial institution that their operations are managed in Spanish language. This financial company has three big actors:
 
@@ -29,7 +30,7 @@ For this company, we've identified the next **required functionalities**:
   - Access to a page that provides available options.
   - Access to a page to review a client dashboard.
 
-# User stories
+## User stories
 
 Based on the required functionalities, we created the next user stories:
 
@@ -41,9 +42,9 @@ Based on the required functionalities, we created the next user stories:
 - US06: Company client dashboard
 
 
-# Appendix
+## Appendix
 
-## Useful references
+### Useful references
 
 - Several definitions of micro frontend concept: [https://micro-frontends.org/](https://micro-frontends.org/)
 - Some examples of micro frontends in [React](https://es.react.dev/) using [webpack](https://webpack.js.org/).
