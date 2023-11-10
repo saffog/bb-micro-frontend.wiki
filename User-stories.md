@@ -100,3 +100,35 @@ La API devolverá la siguiente estructura de datos:
   ]
 }
 ```
+
+## JSON Documentation
+
+This JSON object represents a user's corporate products, including debit accounts, credit cards, and loans.
+
+### `userId`
+
+The user's unique identifier.
+
+### `products`
+
+An array of the user's corporate products.
+
+Each product object has the following properties:
+
+* **`type`** - The type of product, such as `corporate debit`, `corporate credit`, or `corporate loans`.
+* **`description`** - A description of the product.
+* **`accounts`** - An array of the product's accounts.
+
+Each account object has the following properties:
+
+* **`id`** - The account's unique identifier.
+* **`type`** - The type of account, such as `cheques`, `inversiones`, `credito diamante`, `credito gold`, `automotriz`, or `hipotecario`.
+* **`number`** - The account number.
+* **`description`** - A description of the account.
+* **`amount`** - The current balance of the account.
+* **`icon`** - An icon representing the account type.
+
+### Example Usage
+
+The following example shows how to use the JSON object to get the user's corporate debit accounts:
+
