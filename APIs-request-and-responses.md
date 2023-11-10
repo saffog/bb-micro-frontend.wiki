@@ -1,9 +1,8 @@
+## [US06: Company client dashboard](https://github.com/saffog/bb-micro-frontend/wiki/User-stories#us06-company-client-dashboard)
+
 **API Documentation**
-
 **Endpoint:** `/api/corporate-products`
-
 **Method:** `GET`
-
 **Request:**
 
 ```
