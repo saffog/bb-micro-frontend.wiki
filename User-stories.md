@@ -27,7 +27,7 @@
 
 La API devolverá la siguiente estructura de datos:
 
-```{json}
+```json
 {
   "userId": "usid098391",
   "products": [
