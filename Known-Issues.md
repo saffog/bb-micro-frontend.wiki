@@ -1,1 +1,57 @@
-lorem ipson
+# Mock Service Worker (MSW)
+
+Mock Service Worker (MSW) is a powerful library for mocking HTTP requests in your development environment, especially useful for testing purposes. It allows you to intercept and simulate API calls, providing controlled responses without the need for an actual server.
+
+### Features:
+
+- **Request Interception:** Intercept and mock HTTP requests made by your application.
+- **Response Simulation:** Simulate various scenarios by defining custom responses for different API routes.
+- **Testing Support:** Seamlessly integrates with testing libraries like Jest, Mocha, and others, enabling consistent and reliable testing.
+- **Realistic Mocking:** Mimic server behavior, ensuring your application interacts with mocked services as it would with a real backend.
+
+## Installing MSW:
+
+Install MSW as a dependency by running the following command in your project:
+
+   ```bash
+   npm install msw --save-dev
+
+   ```
+Then, using the following command: ``npx msw init <PUBLIC_DIR>`` we will generate an MSW script that will be responsible for intercepting requests at the browser level.
+
+example:
+   ```bash
+   npx msw init ./public
+   ````
+The MSW CLI allows us to generate the next JavaScript file.
+
+![image](https://github.com/saffog/bb-micro-frontend/assets/22448282/60f8b892-02ac-462b-8b81-12b670b37afc)
+
+
+## Define Mock Handler AP
+
+1. **Create the `mocks` folder::**
+   In your `src` directory, create a folder named `mocks`.
+
+2. **Create the `handlers.ts` file::**
+   Within the `mocks` folder, create a TypeScript file named `handlers.ts`. This file will contain the logic to simulate responses for your mock APIs.
+
+3. **Add simulation logic:** We will add the following logic for a GET request. The URL for this endpoint will be ``localhost:<PORT>/user``.
+
+
+   ```typescript
+
+   // src/mocks/handlers.ts
+
+   import { http, HttpResponse } from 'msw'
+
+   // For a GET request
+
+   export const handlers = [
+     http.get('/user', ({ request }) => {
+       return HttpResponse.json({ name: 'John' })
+     }),
+   ];
+
+   ```
+
