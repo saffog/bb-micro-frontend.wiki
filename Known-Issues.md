@@ -77,8 +77,8 @@ The MSW CLI allows us to generate the next JavaScript file.
 
 ## Create the MSW Browser Configuration
 
-1. **Create the `browser.ts` file::**
-   Add the following code to your src/mocks/browser.js file to set up MSW in the browser:
+1. **Create the `browser.ts` file:**
+Add the following code to your src/mocks/browser.js file to set up MSW in the browser:
 
    ```typescript
 
@@ -89,3 +89,33 @@ The MSW CLI allows us to generate the next JavaScript file.
 
    export const worker = setupWorker(...handlers);
    ```
+2. **Starting our Mock server:**
+We need to start the worker by calling worker.start(), which will register and activate the Service Worker. We also only want to enable API mocking in development so our production traffic is unaffected.
+   
+   ```typescript
+   
+   const deferRender = async () => {
+     if (process.env.NODE_ENV !== 'development') return;
+     const { worker } = await import('./mocks/browser');
+   
+     return worker.start();
+   };
+   
+   const root = ReactDOM.createRoot(document.getElementById('root')!);
+   
+   deferRender().then(() => {
+     root.render(
+       <React.StrictMode>
+         <App />
+       </React.StrictMode>
+     );
+   });
+   ```
+
+
+   
+
+   
+
+
+
