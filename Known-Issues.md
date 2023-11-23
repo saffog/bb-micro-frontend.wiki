@@ -54,4 +54,38 @@ The MSW CLI allows us to generate the next JavaScript file.
    ];
 
    ```
+   This mock API will return the following JSON object: ``{ name: 'John' }``.
 
+   Implementation for a API mock of type POST.
+
+   ```typescript
+
+   http.post('/login', async ({ request }) => {
+    const body = await request.json();
+
+    if (body.email === 'test@gmail.com' && body.password === '123456') {
+      return HttpResponse.json(
+        {userId: 1, userProfile: 'personal'},
+        { status: 201 });
+    }
+
+    return new HttpResponse(null, {
+      status: 401,
+      statusText: 'Failed to authenticate!'
+    });
+   })
+
+## Create the MSW Browser Configuration
+
+1. **Create the `browser.ts` file::**
+   Add the following code to your src/mocks/browser.js file to set up MSW in the browser:
+
+   ```typescript
+
+   // src/mocks/browser.js
+
+   import { setupWorker } from 'msw/browser';
+   import { handlers } from './handlers';
+
+   export const worker = setupWorker(...handlers);
+   ```
