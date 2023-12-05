@@ -41,6 +41,14 @@ Based on the required functionalities, we created the next user stories:
 - US05: Personal client dashboard
 - US06: Company client dashboard
 
+Further details about US can be found [here]()
+
+## Architecture
+
+The architecture of the MFs is pretty much similar to the backend services. In the next diagram: 
+
+![](https://github.com/saffog/bb-micro-frontend/blob/main/diagrams/BBArchitecture.drawio.png)
+
 
 ## Appendix
 
