@@ -66,6 +66,9 @@ Notice in the diagram that some microfrontends can contain other microfrontends,
 - Udemy courses of micro frontends:
   - [Microfrontends with React: A Complete Developer's Guide](https://www.udemy.com/course/microfrontend-course/)
   - [Micro-Frontend: Arquitectura de Aplicaciones Web Escalables](https://www.udemy.com/course/micro-frontend-arquitectura-de-aplicaciones-web-escalables/)
+- [Tutorial: How to Implement a Micro Front-end Architecture for Your App](https://www.scalablepath.com/front-end/micro-frontends)
+- [Micro Frontends With Webpack](https://www.c-sharpcorner.com/article/micro-frontends-with-webpack/)
+- [Micro-frontend Architecture - A Guide to Scaling Frontend Development](https://marutitech.com/guide-to-micro-frontend-architecture/)
 
 ### Other references:
 
