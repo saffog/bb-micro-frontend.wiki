@@ -60,6 +60,9 @@ Notice in the diagram that some microfrontends can contain other microfrontends,
   - [What is micro frontend?](https://medium.com/@kunalznk/what-is-micro-frontend-75176334e329)
   - [Building micro frontends with React](https://medium.com/@kunalznk/building-micro-frontends-with-react-7f5a21a99825)
   - [Micro frontend integration](https://medium.com/@kunalznk/micro-frontend-integration-410f16c1a71d)
+  - Implementation using Module [Federation - React Router DOM Example](https://github.com/nebarf/module-federation-react-router-dom)
+  - [Webpack module federation and react-router-dom](https://stackoverflow.com/questions/70639472/webpack-module-federation-and-react-router-dom)
+  - [Webpack Module federation with react router - getting query params from microfrontend module](https://stackoverflow.com/questions/75307921/webpack-module-federation-with-react-router-getting-query-params-from-microfro)
 - Udemy courses of micro frontends:
   - course 1
   - course 2
