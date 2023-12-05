@@ -53,7 +53,7 @@ Notice in the diagram that some microfrontends can contain other microfrontends,
 
 ## Appendix
 
-### Useful references
+### MFs references:
 
 - Several definitions of micro frontend concept: [https://micro-frontends.org/](https://micro-frontends.org/)
 - Some examples of micro frontends in [React](https://es.react.dev/) using [webpack](https://webpack.js.org/):
@@ -64,5 +64,11 @@ Notice in the diagram that some microfrontends can contain other microfrontends,
   - [Webpack module federation and react-router-dom](https://stackoverflow.com/questions/70639472/webpack-module-federation-and-react-router-dom)
   - [Webpack Module federation with react router - getting query params from microfrontend module](https://stackoverflow.com/questions/75307921/webpack-module-federation-with-react-router-getting-query-params-from-microfro)
 - Udemy courses of micro frontends:
-  - course 1
-  - course 2
+  - [Microfrontends with React: A Complete Developer's Guide](https://www.udemy.com/course/microfrontend-course/)
+  - [Micro-Frontend: Arquitectura de Aplicaciones Web Escalables](https://www.udemy.com/course/micro-frontend-arquitectura-de-aplicaciones-web-escalables/)
+
+### Other references:
+
+- [CSS modules](https://create-react-app.dev/docs/adding-a-css-modules-stylesheet/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Mock service worker](https://mswjs.io/docs/)
