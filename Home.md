@@ -41,21 +41,25 @@ Based on the required functionalities, we created the next user stories:
 - US05: Personal client dashboard
 - US06: Company client dashboard
 
-Further details about US can be found [here]()
+Further details about US can be found [here](https://github.com/saffog/bb-micro-frontend/wiki/User-stories)
 
 ## Architecture
 
-The architecture of the MFs is pretty much similar to the backend services. In the next diagram: 
+The architecture of the MFs is similar to the backend services. In the next diagram, we show how we break the monolith into several components and how each component can be assigned to a specific team: 
 
 ![](https://github.com/saffog/bb-micro-frontend/blob/main/diagrams/BBArchitecture.drawio.png)
 
+Notice in the diagram that some microfrontends can contain other microfrontends, for example personal dashboard uses marketing, so in some way personal dashboard is MF that works as host and client. This behavior is known as nested micro frontends.
 
 ## Appendix
 
 ### Useful references
 
 - Several definitions of micro frontend concept: [https://micro-frontends.org/](https://micro-frontends.org/)
-- Some examples of micro frontends in [React](https://es.react.dev/) using [webpack](https://webpack.js.org/).
+- Some examples of micro frontends in [React](https://es.react.dev/) using [webpack](https://webpack.js.org/):
+  - [What is micro frontend?](https://medium.com/@kunalznk/what-is-micro-frontend-75176334e329)
+  - [Building micro frontends with React](https://medium.com/@kunalznk/building-micro-frontends-with-react-7f5a21a99825)
+  - [Micro frontend integration](https://medium.com/@kunalznk/micro-frontend-integration-410f16c1a71d)
 - Udemy courses of micro frontends:
   - course 1
   - course 2
