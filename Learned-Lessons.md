@@ -112,6 +112,7 @@ We need to start the worker by calling worker.start(), which will register and a
    });
    ```
 
+# TODO: Tailwind y encapsulamiento
 
    
 
