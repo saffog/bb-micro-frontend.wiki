@@ -138,12 +138,15 @@ We need to start the worker by calling worker.start(), which will register and a
 This proyect shows a way to fully isolate CSS from leaking between the host and remote applications using a [Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM) wrapper. Basically a Web Component renders a piece of HTML within a web document which contains its own isolated DOM.
 
 1. Render the remote app inside a Shadow DOM container
+
 The container will isolate the CSS rules in the remote app from leaking into the host app. Web Components use the same technique.
 
 2. Put an element with style all: initial; around the Shadow DOM container.
+
 By default the styles inside the Shadow DOM will inherit those coming from the Light DOM. The `all: initial` rule stops this inheritance and isolates the remote app from the host's CSS.
 
 3. Configure the style loader of the remote app to inject styles inside the Shadow.
+
 By default the Webpack style-loader will inject CSS in <style> tags into the <head> of the document. In the project a custom function is passed to the style-loader in the Webpack config of the remote app. It can run in two modes. When the remote app is embedded into the host it injects the CSS into the Shadow DOM container instead of injecting them into the <head>. When the remote app is running standalone the style-loader will work as normal and will inject into the <head>.
 
 
