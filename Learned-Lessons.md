@@ -112,7 +112,27 @@ We need to start the worker by calling worker.start(), which will register and a
    });
    ```
 
-# TODO: Tailwind y encapsulamiento
+# Encapsulamiento de estilos con CSS y Tailwind
+
+## Main Strategies
+
+### Shadow DOM:
+
+- Use Shadow DOM to encapsulate styles and HTML structures within each microfrontend.
+- Each microfrontend could expose a clean interface through its Shadow DOM, allowing styles to remain isolated.
+- Note that support for Shadow DOM may vary between browsers.
+
+### CSS-in-JS:
+
+- Use CSS-in-JS libraries (such as Styled Components, Emotion, or JSS) to encapsulate styles at the component level.
+- Each microfrontend can manage its styles within its own context, avoiding conflicts with other microfrontends.
+
+### Unique Class Names:
+
+- Ensure that all CSS classes in each microfrontend have unique names.
+- You can use specific naming conventions or tools like PostCSS with CSS modules to automatically generate unique class names.
+
+
 
    
 
