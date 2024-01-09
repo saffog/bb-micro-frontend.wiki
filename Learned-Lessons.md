@@ -144,8 +144,8 @@ The container will isolate the CSS rules in the remote app from leaking into the
 By default the styles inside the Shadow DOM will inherit those coming from the Light DOM. The `all: initial` rule stops this inheritance and isolates the remote app from the host's CSS.
 
 3. Configure the style loader of the remote app to inject styles inside the Shadow.
+By default the Webpack style-loader will inject CSS in <style> tags into the <head> of the document. In the project a custom function is passed to the style-loader in the Webpack config of the remote app. It can run in two modes. When the remote app is embedded into the host it injects the CSS into the Shadow DOM container instead of injecting them into the <head>. When the remote app is running standalone the style-loader will work as normal and will inject into the <head>.
 
-   
 
 
 
