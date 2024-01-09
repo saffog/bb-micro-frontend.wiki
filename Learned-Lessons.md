@@ -147,7 +147,7 @@ By default the styles inside the Shadow DOM will inherit those coming from the L
 
 3. Configure the style loader of the remote app to inject styles inside the Shadow.
 
-By default the Webpack style-loader will inject CSS in <style> tags into the <head> of the document. In the project a custom function is passed to the style-loader in the Webpack config of the remote app. It can run in two modes. When the remote app is embedded into the host it injects the CSS into the Shadow DOM container instead of injecting them into the <head>. When the remote app is running standalone the style-loader will work as normal and will inject into the <head>.
+By default the Webpack style-loader will inject CSS in `<style>`tagsintothe`<head>` ofthedocument. In the project a custom function is passed to the style-loader in the Webpack config of the remote app. It can run in two modes. When the remote app is embedded into the host it injects the CSS into the Shadow DOM container instead of injecting them into the <head>. When the remote app is running standalone the style-loader will work as normal and will inject into the <head>.
 
 
 
