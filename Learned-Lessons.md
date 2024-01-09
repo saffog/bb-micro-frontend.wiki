@@ -133,8 +133,17 @@ We need to start the worker by calling worker.start(), which will register and a
 - You can use specific naming conventions or tools like PostCSS with CSS modules to automatically generate unique class names.
 
 
+## Style encapsulation implementation
 
-   
+This proyect shows a way to fully isolate CSS from leaking between the host and remote applications using a [Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM) wrapper. Basically a Web Component renders a piece of HTML within a web document which contains its own isolated DOM.
+
+1. Render the remote app inside a Shadow DOM container
+The container will isolate the CSS rules in the remote app from leaking into the host app. Web Components use the same technique.
+
+2. Put an element with style all: initial; around the Shadow DOM container.
+By default the styles inside the Shadow DOM will inherit those coming from the Light DOM. The `all: initial` rule stops this inheritance and isolates the remote app from the host's CSS.
+
+3. Configure the style loader of the remote app to inject styles inside the Shadow.
 
    
 
