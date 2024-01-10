@@ -156,4 +156,6 @@ By default the Webpack style-loader will inject CSS in `<style>`tags into the`<h
 
 * It's also important to consider that the style isolation technique used in the project has an implementation drawback when used in nested microfrontends. This is because the style loader implemented at the first level of microfrontend nesting lacks the ability to obtain compiled styles from microfrontends nested at a deeper level.
 
+## References
+- https://github.com/module-federation/module-federation-examples/blob/master/css-isolation/README.md
 
