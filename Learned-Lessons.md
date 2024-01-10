@@ -147,8 +147,13 @@ By default the styles inside the Shadow DOM will inherit those coming from the L
 
 3. Configure the style loader of the remote app to inject styles inside the Shadow.
 
-By default the Webpack style-loader will inject CSS in `<style>`tagsintothe`<head>` ofthedocument. In the project a custom function is passed to the style-loader in the Webpack config of the remote app. It can run in two modes. When the remote app is embedded into the host it injects the CSS into the Shadow DOM container instead of injecting them into the <head>. When the remote app is running standalone the style-loader will work as normal and will inject into the <head>.
+By default the Webpack style-loader will inject CSS in `<style>`tags into the`<head>` ofthedocument. In the project a custom function is passed to the style-loader in the Webpack config of the remote app. It can run in two modes. When the remote app is embedded into the host it injects the CSS into the Shadow DOM container instead of injecting them into the <head>. When the remote app is running standalone the style-loader will work as normal and will inject into the <head>.
 
 
+## Important Notes
+
+* When working with Tailwind CSS and aiming to implement style isolation in a project, abstracting predefined Tailwind classes can be a useful practice. The main reason behind this is that, by abstracting classes, you can control and customize styles more specifically, avoiding conflicts, and enhancing modularity. In this case, we will use Tailwind's style modularization so that the styleLoader.js file can determine how styles will be inserted and handled.
+
+* It's also important to consider that the style isolation technique used in the project has an implementation drawback when used in nested microfrontends. This is because the style loader implemented at the first level of microfrontend nesting lacks the ability to obtain compiled styles from microfrontends nested at a deeper level.
 
 
